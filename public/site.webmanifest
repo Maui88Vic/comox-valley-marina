@@ -1,0 +1,16 @@
+{
+  "name": "Comox Valley Marina",
+  "short_name": "CVM",
+  "description": "Private, secure moorage in the heart of Comox, BC.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1E1B4B",
+  "theme_color": "#1E1B4B",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
