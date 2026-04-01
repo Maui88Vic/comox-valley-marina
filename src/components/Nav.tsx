@@ -65,7 +65,7 @@ export function Nav() {
           aria-label="Comox Valley Marina — Home"
         >
           <Image
-            src="/images/logo.jpg"
+            src="/images/logo.png"
             alt="Comox Valley Marina"
             width={220}
             height={55}
